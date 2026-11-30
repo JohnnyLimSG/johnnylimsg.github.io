@@ -273,7 +273,6 @@ section { padding: 64px 0; border-top: 1px solid var(--line); }
 .layers, .article .layers { list-style: none; padding: 0; margin: 24px 0 32px; counter-reset: layer; }
 .layers > li { counter-increment: layer; position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px 18px; margin: 0 0 14px; }
 .layers > li::before { content: "Layer " counter(layer); display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 3px 10px; margin-bottom: 8px; }
-.layers > li:not(:last-child)::after { content: ""; position: absolute; left: 38px; bottom: -15px; width: 2px; height: 14px; background: var(--accent); }
 .layers h3 { margin: 0 0 2px; font-size: 1.35rem; }
 .layers h3 small { font-family: var(--sans); font-size: 0.85rem; font-weight: 600; color: var(--muted); margin-left: 6px; letter-spacing: 0; }
 .layers .goal { margin: 0 0 12px; font-weight: 600; color: var(--ink); }
