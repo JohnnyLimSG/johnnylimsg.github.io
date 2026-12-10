@@ -38,6 +38,23 @@ any image below the first screen.
 section, the author box on posts and the Person schema `image`. To change it, replace both files
 with a square photo of the same name.
 
+**Brand colours:** use these for banners, share images, tables, charts and diagrams, so they
+match the digital marketing guide's banner (the reference design):
+
+| Colour | Hex | Use |
+|---|---|---|
+| Teal | `#0f6b5c` | Main brand colour: title panels, table headers, accents |
+| Charcoal | `#16211f` | Dark panels and backgrounds, body text on light |
+| Gold | `#d9a441` | Highlight: the key number or the one item to notice |
+| Mint | `#5fc2ad` | Secondary accent on dark backgrounds |
+| Pale mint | `#bfe9de` | Labels and small text on teal |
+| Off-white | `#faf8f4` | Text on dark; never as a banner background (it matches the page) |
+| Grey-green | `#b9cbc6` | Secondary text on charcoal |
+
+Banners should not use the page background colour, so they stand out from the page. The same
+colours are available in `assets/styles.css` as `--accent`, `--ink`, `--brand-gold`,
+`--brand-mint` and `--paper`.
+
 ---
 
 ## Publishing on GitHub Pages (about 10 minutes, all in the browser)
