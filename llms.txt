@@ -18,7 +18,7 @@
 - [Case studies](https://johnnylimsg.github.io/case-studies/): Detailed SEO and GEO case studies with situation, approach, results and lessons
 - [From paid search to #1 on Google and cited by AI: a Singapore executive search firm](https://johnnylimsg.github.io/case-studies/executive-search-firm-seo-geo/): Almost no SEO and ~6 visitors a month from paid search, to #1 on Google in about six weeks, AI Overview and ChatGPT citations about two months later, and ~30 enquiries in six months that all became clients
 
-- [From almost no visitors to around 1,000 a month: content strategy for a B2B consulting firm](https://johnnylimsg.github.io/case-studies/b2b-consulting-content-strategy/): Website not found on Google with 1–2 visits a month, to around 1,000 a month in 12 months through technical SEO, consultant-informed content (two articles a month, quarterly reports, webinars) and a HubSpot newsletter; enquiries, webinar sign-ups and new clients
+- [500x monthly website visits in 12 months: content strategy for a B2B consulting firm](https://johnnylimsg.github.io/case-studies/b2b-consulting-content-strategy/): Website not found on Google to 500x the monthly visits in 12 months (1–2 to around 1,000 a month) through technical SEO, consultant-informed content (two articles a month, quarterly reports, webinars) and a HubSpot newsletter; enquiries, webinar sign-ups and new clients
 
 ## Guides
 - [Digital marketing in Singapore: is it worth it in 2026? A practitioner's answer](https://johnnylimsg.github.io/digital-marketing-singapore/): A practitioner's guide to digital marketing in Singapore: what the job involves, whether it's in demand, what digital marketers earn (MOM 2025 wage data), whether it pays, and how to get started.
