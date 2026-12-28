@@ -248,8 +248,8 @@ section { padding: 64px 0; border-top: 1px solid var(--line); }
 .article tbody tr:nth-child(even) { background: #f3f8f6; }
 .article tbody th { font-family: var(--serif); font-size: 1.05rem; color: var(--ink); white-space: nowrap; }
 .article tbody tr:last-child th, .article tbody tr:last-child td { border-bottom: 0; }
-.wage-table tbody th { white-space: normal; }
-.wage-table td { font-variant-numeric: tabular-nums; }
+.wage-table tbody th, .num-table tbody th { white-space: normal; }
+.wage-table td, .num-table td { font-variant-numeric: tabular-nums; }
 .wage-table td:nth-of-type(2) { font-weight: 700; color: var(--accent); }
 .table-source { margin-top: -16px; font-size: 0.85rem; color: var(--muted); }
 .sources li { font-size: 0.95rem; color: var(--ink-soft); }
