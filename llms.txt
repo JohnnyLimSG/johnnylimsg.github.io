@@ -23,6 +23,9 @@
 ## Guides
 - [Digital marketing in Singapore: is it worth it in 2026? A practitioner's answer](https://johnnylimsg.github.io/digital-marketing-singapore/): A practitioner's guide to digital marketing in Singapore: what the job involves, whether it's in demand, what digital marketers earn (MOM 2025 wage data), whether it pays, and how to get started.
 
+## Reference
+- [SEO and GEO glossary](https://johnnylimsg.github.io/glossary/): Plain-English definitions of 37 SEO, GEO and AI search terms, including AEO, AI Overviews, E-E-A-T, schema markup, robots.txt, llms.txt, GPTBot, OAI-SearchBot and Core Web Vitals.
+
 ## Blog
 - [Digital marketing salary in Singapore (2026): MOM data by role, age and industry](https://johnnylimsg.github.io/blog/digital-marketing-salary-singapore/): What digital marketers earn in Singapore, from MOM's latest wage survey: median pay and the 25th–75th percentile range by role, plus how pay changes with age, industry and company size.
 - [SEO 101: how search and AI search work, and where to start](https://johnnylimsg.github.io/blog/seo-101/): A plain-English beginner's guide to SEO and GEO: how Google and AI search find and choose pages, the six basics that matter most, and the myths you can safely ignore.
