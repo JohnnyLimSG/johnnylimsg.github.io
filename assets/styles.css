@@ -318,3 +318,7 @@ section { padding: 64px 0; border-top: 1px solid var(--line); }
 .posts-grid p { font-size: 0.95rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .more-link { margin: 22px 0 0; text-align: center; }
 @media (max-width: 760px) { .posts-grid { grid-template-columns: 1fr; } }
+.posts-grid li.with-thumb { padding: 0 0 20px; overflow: hidden; }
+.posts-grid li.with-thumb .thumb { margin: 0 0 16px; }
+.posts-grid li.with-thumb .thumb img { border: 0; border-radius: 0; border-bottom: 1px solid var(--line); }
+.posts-grid li.with-thumb > :not(.thumb) { margin-left: 22px; margin-right: 22px; }
